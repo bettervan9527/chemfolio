@@ -23,6 +23,12 @@ export interface Project {
   technologies: string[]
 }
 
+export interface SoftwareCopyright {
+  name: string
+  role: string
+  description: string
+}
+
 export interface Skill {
   name: string
   level: number
@@ -56,6 +62,7 @@ export interface Profile {
   education: Education[]
   publications: Publication[]
   projects: Project[]
+  softwareCopyrights: SoftwareCopyright[]
   skills: SkillCategory[]
   contact: Contact
   social: Social[]

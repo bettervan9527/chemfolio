@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { id: 'hero', label: '首页' },
   { id: 'about', label: '关于我' },
   { id: 'publications', label: '实验进程' },
+  { id: 'software-copyrights', label: '软件著作权' },
   { id: 'skills', label: '技能工具' },
   { id: 'contact', label: '联系方式' },
 ]

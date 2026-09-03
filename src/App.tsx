@@ -14,6 +14,9 @@ const AboutSection = lazy(() =>
 const PublicationsSection = lazy(() => 
   import('@/components/publications/PublicationsSection').then(({ PublicationsSection }) => ({ default: PublicationsSection }))
 )
+const SoftwareCopyrightsSection = lazy(() => 
+  import('@/components/softwareCopyrights/SoftwareCopyrightsSection').then(({ SoftwareCopyrightsSection }) => ({ default: SoftwareCopyrightsSection }))
+)
 const SkillsSection = lazy(() => 
   import('@/components/skills/SkillsSection').then(({ SkillsSection }) => ({ default: SkillsSection }))
 )
@@ -70,6 +73,10 @@ export default function App() {
         
         <LazyLoad placeholder={<SectionPlaceholder />} sectionId="publications">
           <PublicationsSection />
+        </LazyLoad>
+        
+        <LazyLoad placeholder={<SectionPlaceholder />} sectionId="software-copyrights">
+          <SoftwareCopyrightsSection />
         </LazyLoad>
         
         <LazyLoad placeholder={<SectionPlaceholder />} sectionId="skills">

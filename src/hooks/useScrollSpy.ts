@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useAppStore } from '@/store/useAppStore'
 
-const SECTION_IDS = ['hero', 'about', 'publications', 'skills', 'contact']
+const SECTION_IDS = ['hero', 'about', 'publications', 'software-copyrights', 'skills', 'contact']
 
 export function useScrollSpy() {
   const setActiveSection = useAppStore((s) => s.setActiveSection)
